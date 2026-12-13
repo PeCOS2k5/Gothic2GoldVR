@@ -6,7 +6,7 @@
 
 Gothic II Gold VR is a PC VR mod by **PeCOS2k5**. It renders Gothic II in native stereo 3D with head tracking and tracked motion controllers. It brings the original campaigns into VR, including their quests, dialogue, combat and progression.
 
-**[Download the official Windows installer](https://github.com/PeCOS2k5/Gothic2GoldVR/releases/latest)** · [Report a bug](https://github.com/PeCOS2k5/Gothic2GoldVR/issues) · [Support the project on Ko-fi](https://ko-fi.com/pecos2k5)
+**[Download the official Windows installer](https://github.com/PeCOS2k5/Gothic2GoldVR/releases/latest)** · [Changelog](CHANGELOG.md) · [Report a bug](https://github.com/PeCOS2k5/Gothic2GoldVR/issues) · [Support the project on Ko-fi](https://ko-fi.com/pecos2k5)
 
 ## Campaigns
 
@@ -43,9 +43,9 @@ The reference controllers are Meta Quest 3 Touch Plus. The launcher has an OpenX
 
 The original games and their saves stay in place. If you install another campaign later, select it in the launcher and choose **Setup → Prepare VR copy** to copy it and install its requirements. **Repair VR copy** backs up an incomplete copy and transfers its VR saves. Updating or uninstalling the launcher keeps its game copies, settings, and saves. The **Mods** page includes download links for the optional add-ons.
 
-### Upgrade from 1.0
+### Upgrade from 1.0, 1.01 or 1.02
 
-Close the launcher and the game. Run the 1.01 installer in your existing Gothic II VR installation folder and then click **Save and Launch** in the launcher. Your VR game copies, saves, mods and settings are preserved. [Full upgrade instructions](https://github.com/PeCOS2k5/Gothic2GoldVR/releases/tag/v1.01)
+Close the game and launcher. Run the [1.03 installer](https://github.com/PeCOS2k5/Gothic2GoldVR/releases/tag/v1.03) and select your existing Gothic II VR folder containing `Program` and `Games`. Open the launcher, select your campaign and click **Save and Launch**. The update preserves VR game copies, saves, optional mods, settings and hand calibration. Check the launcher title bar for **v1.03**.
 
 ## Default Meta Quest 3 controls
 
@@ -66,8 +66,10 @@ Controller illustrations from [Meta Quest Hardware Art](https://developers.meta.
 | Right thumbstick click | Open or close the radial. |
 | B | Draw or sheathe the weapon. In the radial, change pages. In the loot view, take all. |
 | Right trigger | Interact, confirm, or use the equipped ranged weapon or spell. With a bow, hold to grab the string and release to shoot. Also skips the current spoken line. |
-| Right grip | Block in melee or go back in a UI. In a video, skip playback. |
+| Right grip | Block in melee, cancel trade, leave a chest or go back in a menu. In a video, skip playback. |
 | Right grip, double tap | Exit an active animal transformation. |
+
+During NPC conversations, use the right trigger to skip the current line or confirm a choice. Select the conversation's exit option to leave. The cancel grip no longer ends conversations. Left-handed mode mirrors the controls.
 
 The radial opens on **Quick slots**. Press **B** for **Actions**, where you can find **Torch** and **Calibrate hands**. Press **B** again for **Mods** when a supported optional plugin is active. For example, Archolos players can open **zFoods** there, turn pages with the left stick, and close it with the right grip. Use **Controls** in the launcher to test and change button assignments.
 
