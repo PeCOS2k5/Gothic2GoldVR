@@ -10,6 +10,8 @@ Gothic II Gold VR is a PC VR mod by **PeCOS2k5**. It renders Gothic II in native
 
 ## Campaigns
 
+**Archolos 2.0 VR is still a BETA release.** Moving from Archolos 1.x to 2.0 requires a new game. Use **Upgrade to 2.0** in the launcher to keep a backup of your existing VR copy.
+
 | Campaign | What you need |
 | --- | --- |
 | **Gothic II: Night of the Raven** | A local installation of Gothic II Gold Edition. |
@@ -19,6 +21,8 @@ Gothic II Gold VR is a PC VR mod by **PeCOS2k5**. It renders Gothic II in native
 [Gothic II Gold on Steam](https://store.steampowered.com/app/39510/) · [Gothic II Gold on GOG](https://www.gog.com/en/game/gothic_2_gold_edition) · [Archolos on Steam](https://store.steampowered.com/app/1467450/) · [Archolos on GOG](https://www.gog.com/en/game/the_chronicles_of_myrtana_archolos)
 
 ## Features
+
+In **Combat**, adjust **Minimum grip travel for swings (cm)** separately from blade travel and speed. A shorter blade may also need a lower swing distance and speed. In the Archolos 2.0 inventory, move the turning stick left or right to switch categories.
 
 - Native stereo 3D with six degrees of freedom for the headset and both controllers.
 - Motion-controlled melee, two-handed support grips, bow draw, crossbow aiming, and hand-aimed magic.
@@ -43,9 +47,9 @@ The reference controllers are Meta Quest 3 Touch Plus. The launcher has an OpenX
 
 The original games and their saves stay in place. If you install another campaign later, select it in the launcher and choose **Setup → Prepare VR copy** to copy it and install its requirements. **Repair VR copy** backs up an incomplete copy and transfers its VR saves. Updating or uninstalling the launcher keeps its game copies, settings, and saves. The **Mods** page includes download links for the optional add-ons.
 
-### Upgrade from 1.0, 1.01 or 1.02
+### Upgrade from 1.0, 1.01, 1.02 or 1.03
 
-Close the game and launcher. Run the [1.03 installer](https://github.com/PeCOS2k5/Gothic2GoldVR/releases/tag/v1.03) and select your existing Gothic II VR folder containing `Program` and `Games`. Open the launcher, select your campaign and click **Save and Launch**. The update preserves VR game copies, saves, optional mods, settings and hand calibration. Check the launcher title bar for **v1.03**.
+Close the game and launcher. Run the [1.04 installer](https://github.com/PeCOS2k5/Gothic2GoldVR/releases/tag/v1.04) and select your existing Gothic II VR folder containing `Program` and `Games`. Open the launcher, select your campaign and click **Save and Launch**. The update preserves VR game copies, saves, optional mods, settings and hand calibration. Check the launcher title bar for **v1.04**.
 
 ## Default Meta Quest 3 controls
 
@@ -71,7 +75,7 @@ Controller illustrations from [Meta Quest Hardware Art](https://developers.meta.
 
 During NPC conversations, use the right trigger to skip the current line or confirm a choice. Select the conversation's exit option to leave. The cancel grip no longer ends conversations. Left-handed mode mirrors the controls.
 
-The radial opens on **Quick slots**. Press **B** for **Actions**, where you can find **Torch** and **Calibrate hands**. Press **B** again for **Mods** when a supported optional plugin is active. For example, Archolos players can open **zFoods** there, turn pages with the left stick, and close it with the right grip. Use **Controls** in the launcher to test and change button assignments.
+The radial opens on **Quick slots**. Press **B** for **Actions**, where you can find **Torch** and **Calibrate hands**. In Archolos 2.0, press **B** again for the **Archolos** page. Continue to **Mods** when a supported optional plugin is active. For example, Archolos players can open **zFoods** there, turn pages with the left stick, and close it with the right grip. Use **Controls** in the launcher to test and change button assignments.
 
 ## Troubleshooting and bug reports
 

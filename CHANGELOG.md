@@ -1,5 +1,27 @@
 # Changelog
 
+## [1.04](https://github.com/PeCOS2k5/Gothic2GoldVR/releases/tag/v1.04) · 2026-12-24
+
+**Archolos 2.0 VR is still a BETA release.** Start a new game when moving from Archolos 1.x to 2.0. The launcher keeps a backup of your 1.x VR copy when you use **Upgrade to 2.0**.
+
+### Archolos 2.0
+
+- Added a dedicated Archolos radial page after Actions. With the default right-handed layout, press B twice from Quick slots.
+- In your personal inventory, move the turning stick left or right to switch categories. Return the stick to centre between steps. The selected category appears in the headset.
+- Fixed double images on water and animated seagulls. Clouds stay in the sky as you turn your head.
+- Adjusted label spacing and added a safeguard for particle effects when equipping a torch from inventory.
+- The launcher checks your local Archolos installation for compatible 2.0.x patches at launch.
+
+### Stereo menus and combat
+
+- The character screen, journal and pause menu now keep the world behind them in live stereo during gameplay.
+- Added **Minimum grip travel for swings (cm)** under **Combat**. Choose 1–30 cm independently of blade travel. The initial setting follows your previous swing distance. Stabs retain their own thresholds.
+- For short knives, try 5 cm of grip travel. If hits still require too much movement, lower minimum swing distance and one-handed swing speed as well.
+
+### Updating
+
+Close the game and launcher. Run Gothic2GoldVR-1.04-Installer.exe and select your existing Gothic II VR folder containing Program and Games. Choose your campaign and click **Save and Launch**. The update preserves existing settings, saves, optional mods and hand calibration. Check the launcher title for v1.04.
+
 ## [1.03](https://github.com/PeCOS2k5/Gothic2GoldVR/releases/tag/v1.03) · 2026-12-13
 
 ### Dialogue and interface
