@@ -75,7 +75,63 @@ Controller illustrations from [Meta Quest Hardware Art](https://developers.meta.
 
 During NPC conversations, use the right trigger to skip the current line or confirm a choice. Select the conversation's exit option to leave. The cancel grip no longer ends conversations. Left-handed mode mirrors the controls.
 
-The radial opens on **Quick slots**. Press **B** for **Actions**, where you can find **Torch** and **Calibrate hands**. In Archolos 2.0, press **B** again for the **Archolos** page. Continue to **Mods** when a supported optional plugin is active. For example, Archolos players can open **zFoods** there, turn pages with the left stick, and close it with the right grip. Use **Controls** in the launcher to test and change button assignments.
+## Archolos 2.0 VR guide
+
+**Archolos 2.0 VR is still a BETA release.** This applies to Mod of the Decade. The VR launcher also supports Night of the Raven and Gothic II Classic.
+
+### Installing or upgrading Archolos
+
+1. Install The Chronicles of Myrtana: Archolos separately through Steam or GOG. Launch Gothic II VR, select **Chronicles of Myrtana: Archolos** and open **Setup**.
+2. For a first installation, choose **Prepare VR copy** if Setup has not already created one. If you have an Archolos 1.x VR copy, update the original game to 2.0 first, then choose **Upgrade to 2.0**. Leave enough free space for another full copy.
+3. **Start a new game when moving from Archolos 1.x to 2.0.** The launcher keeps the old VR copy as a backup. Version 2.0 uses a separate save folder. Updating the VR mod alone on an existing 2.0 playthrough does not require restarting.
+4. Choose your **VR Runtime** and click **Save and Launch**. Check **Setup** for the detected Archolos version. At launch the VR mod checks the local game installation for compatible newer 2.0.x patches in the same language.
+
+### Open the Archolos wheel
+
+Click the **right stick**, press **B twice**, tilt the right stick toward an action and squeeze the **right trigger**. In left-handed mode, click the **left stick**, press **Y twice**, tilt the left stick and squeeze the **left trigger**. The highlighted action stays selected when you release the stick. Use the grip on that hand to cancel.
+
+The wheel opens on **Quick slots**. One page press takes you to **Actions** for Inventory, Character, Journal, Map, Magic, Main menu, Quicksave, Recenter, Calibrate hands and Torch. The second press opens **Archolos**. A **Mods** page follows when supported optional plugins are available.
+
+- **Summon attack** orders your active summon to attack the target selected by the game. If nothing happens, check that you have a summon and a valid target.
+- **Toggle passive** switches your summon's passive behaviour on or off.
+- **Dismiss summon** requires holding the confirm trigger for **0.8 seconds** while that sector is selected. Release early to cancel.
+- **Toggle acrobatics** turns the learned ability on or off. You must learn it in the game first.
+- **Toggle scenery** shows or hides additional scenery.
+
+### Quest Touch controls
+
+These are the default bindings. If you remap buttons, use the actions shown in **Controls** in your launcher.
+
+| Action | Right-handed | Left-handed |
+| --- | --- | --- |
+| Move, navigate lists and choose dialogue answers | Left stick | Right stick |
+| Turn or select a wheel sector | Right stick | Left stick |
+| Open or close the wheel | Click right stick | Click left stick |
+| Change wheel page | B | Y |
+| Confirm, interact or advance a spoken line | Right trigger | Left trigger |
+| Back or cancel | Right grip | Left grip |
+| Open or close inventory | Y | B |
+| Change personal inventory category | Right stick left/right | Left stick left/right |
+| Change crafting tab | Left stick left/right | Right stick left/right |
+| Take all in a loot window | B | Y |
+| Recenter your view | Click left stick | Click right stick |
+| Leave animal form | Double-tap right grip | Double-tap left grip |
+
+### Inventory, workshops and quests
+
+- **Inventory.** Use the movement stick to browse items. Flick the turning stick sideways once per category and let it return to centre. The selected category name appears in the headset. Trading and container transfers keep their usual controls.
+- **Crafting.** In a workshop with tabs, tilt the movement stick sideways to switch tabs and up or down to highlight a recipe. Confirm with the trigger. Use Back to leave a workshop, writing desk or chest.
+- **Conversations and map.** Confirm advances the current line or selects a highlighted reply. Choose the NPC's exit option to end the conversation. On the Archolos map, Confirm closes the map.
+- **Text entry.** When a quest asks you to type an answer, choose the text entry option. Move across the virtual keyboard with the movement stick and press Confirm for each key. **Space** inserts a space, **Del** removes the last character, **OK** submits and Back cancels. The keyboard supports basic Latin letters, digits and a period.
+- **Summons and arena.** With the summon interface enabled, your summon's health appears above mana. Overheal appears above health. During a tournament, look at the top corners for fighter health and press Confirm to cheer when the quest allows it.
+- **Transformations.** Animal form uses a third-person view. Double-tap Back to return to human form.
+- **Teleportation.** The game still checks where you can use teleportation runes. Watch for an in-headset message if the rune does not activate.
+
+### Tuning short weapons
+
+Open **Combat → Minimum grip travel for swings (cm)**. This measures how far your controller moves away from its starting point during a swing. Rotating your wrist in place does not count. The slider covers **1–30 cm** and applies to one-handed and two-handed swings. Stabs use separate settings.
+
+For a short knife, try **5 cm** of grip travel first. If hits still require a wide arc, reduce **Minimum swing distance**. If only very fast strikes register, reduce **Minimum one-handed swing speed**. Adjust one setting at a time and click **Save and Launch**. Raising grip travel helps prevent accidental hits from small wrist movements.
 
 ## Troubleshooting and bug reports
 
