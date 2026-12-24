@@ -115,6 +115,14 @@ These are the default bindings. If you remap buttons, use the actions shown in *
 | Change crafting tab | Left stick left/right | Right stick left/right |
 | Take all in a loot window | B | Y |
 | Recenter your view | Click left stick | Click right stick |
+| Draw or sheathe weapon | B | Y |
+| Jump or toggle sneak | Right stick up or down | Left stick up or down |
+| Surface or dive while swimming | Hold right stick up or down | Hold left stick up or down |
+| Block in melee | Right grip | Left grip |
+| Support a two-handed weapon or crossbow | Left grip | Right grip |
+| Use a health potion | Double-tap left trigger | Double-tap right trigger |
+| Draw a bowstring and shoot | Hold and release right trigger | Hold and release left trigger |
+| Cast an equipped spell | Right trigger | Left trigger |
 | Leave animal form | Double-tap right grip | Double-tap left grip |
 
 ### Inventory, workshops and quests
